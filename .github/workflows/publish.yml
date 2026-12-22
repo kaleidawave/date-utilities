@@ -1,6 +1,8 @@
 name: Build and publish libraries and assets
 
-on: [push]
+on:
+  push:
+    branches: [main]
 
 jobs:
   check:
